@@ -1,0 +1,132 @@
+:root {
+    --bg: #030305;
+    --card: rgba(255, 255, 255, 0.03);
+    --cyan: #00f2ff;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--bg);
+    color: white;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.cursor-glow {
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(0, 242, 255, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: -1;
+    transform: translate(-50%, -50%);
+}
+
+.glass-container {
+    background: var(--card);
+    backdrop-filter: blur(25px);
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 35px;
+    width: 400px;
+    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.6);
+}
+
+.search-section {
+    display: flex;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 10px 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.search-section input {
+    background: transparent;
+    border: none;
+    color: white;
+    width: 100%;
+    outline: none;
+}
+
+.search-section button {
+    background: transparent;
+    border: none;
+    color: var(--cyan);
+    cursor: pointer;
+}
+
+.main-display {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.main-display h1 {
+    font-size: 4.5rem;
+    font-weight: 800;
+    color: var(--cyan);
+    margin-bottom: 0;
+}
+
+.main-display h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.main-display p {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    opacity: 0.5;
+}
+
+.regional-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.city-card {
+    background: rgba(255, 255, 255, 0.02);
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.city-card:hover {
+    border-color: var(--cyan);
+    background: rgba(0, 242, 255, 0.05);
+    transform: translateY(-3px);
+}
+
+.city-card span {
+    font-size: 0.7rem;
+    color: #777;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.city-card p {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.footer-tag {
+    font-size: 0.6rem;
+    text-align: center;
+    margin-top: 25px;
+    opacity: 0.3;
+    letter-spacing: 1px;
+}
